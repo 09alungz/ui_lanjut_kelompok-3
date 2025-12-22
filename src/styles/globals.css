@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+/* Design Tokens */
+:root {
+  /* Colors - Navy Blue, Gold, White Theme */
+  --color-primary: #1e3a5f; /* Navy Blue */
+  --color-primary-hover: #0f1f3d; /* Dark Navy */
+  --color-accent: #D4AF37; /* Gold */
+  --color-accent-hover: #C9A02C; /* Dark Gold */
+  --color-neutral-900: #0F172A;
+  --color-neutral-600: #334155;
+  --color-neutral-200: #E2E8F0;
+  --color-neutral-100: #F1F5F9;
+  --color-success: #10B981;
+  --color-danger: #E11D48;
+  --color-warning: #F59E0B;
+  --color-focus: #D4AF37; /* Gold for focus */
+  
+  /* Spacing - 8px grid */
+  --spacing-1: 0.5rem; /* 8px */
+  --spacing-2: 1rem; /* 16px */
+  --spacing-3: 1.5rem; /* 24px */
+  --spacing-4: 2rem; /* 32px */
+  --spacing-5: 2.5rem; /* 40px */
+  --spacing-6: 3rem; /* 48px */
+  
+  /* Radius */
+  --radius-sm: 0.5rem; /* 8px */
+  --radius-md: 0.75rem; /* 12px */
+  --radius-lg: 1rem; /* 16px */
+  
+  /* Shadow */
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.12);
+  --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+/* Typography - Inter */
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-neutral-100 text-neutral-900 antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 1rem; /* 16px */
+    font-weight: 400;
+    line-height: 1.5;
+  }
+  
+  h1 {
+    font-size: 2rem; /* 32px */
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--color-neutral-900);
+  }
+  
+  h2 {
+    font-size: 1.5rem; /* 24px */
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--color-neutral-900);
+  }
+  
+  h3 {
+    font-size: 1.25rem; /* 20px */
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-neutral-900);
+  }
+  
+  h4 {
+    font-size: 1rem; /* 16px */
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--color-neutral-900);
+  }
+  
+  p {
+    font-size: 1rem; /* 16px */
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--color-neutral-600);
+  }
+  
+  small {
+    font-size: 0.875rem; /* 14px */
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--color-neutral-600);
+  }
+  
+  label {
+    font-size: 0.875rem; /* 14px */
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--color-neutral-900);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #F1F5F9;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94A3B8;
+  }
+}
+
+/* Custom Tailwind Extensions */
+@theme {
+  --color-primary: #1e3a5f; /* Navy Blue */
+  --color-primary-hover: #0f1f3d; /* Dark Navy */
+  --color-accent: #D4AF37; /* Gold */
+  --color-accent-hover: #C9A02C; /* Dark Gold */
+  --color-neutral-900: #0F172A;
+  --color-neutral-600: #334155;
+  --color-neutral-500: #64748B;
+  --color-neutral-400: #94A3B8;
+  --color-neutral-200: #E2E8F0;
+  --color-neutral-100: #F1F5F9;
+  --color-neutral-50: #F8FAFC;
+  --color-success: #10B981;
+  --color-danger: #E11D48;
+  --color-warning: #F59E0B;
+  --color-focus: #D4AF37; /* Gold for focus */
+  
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 2rem;
+}
